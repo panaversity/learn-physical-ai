@@ -195,7 +195,7 @@ Use the work-checker skill on step-01-the-flour-store-and-its-day. Then run carg
 
 *Choose one.*
 
-**5.** You wire the HC-SR04 bought in a local market to the ESP32-S3. It runs on 5 V. What must you add?
+**5.** You wire a generic 5 V HC-SR04 to the ESP32-S3. What must you add?
 
 - A. A second USB cable to the sensor, so it has its own 5 V supply and can't load the board.
 - B. A voltage divider on its echo pin, since the board's inputs take 3.3 V, not 5 V.

@@ -7,12 +7,12 @@
 | Tier | What you get | Cost (US$, estimates) |
 | --- | --- | --- |
 | **Virtual** (default) | The store on your laptop board, in QEMU and in Wokwi in the browser | 0 |
-| **Standard kit** | The flour store on a breadboard (the README's kit table) | about 13 at local prices in Pakistan |
-| **Advanced** | Standard kit plus a Seeed Studio XIAO ESP32-S3 Sense (camera and microphone) | about 25 at local prices, 18.90 list for the XIAO |
+| **Standard kit** | The flour store on a breadboard (the README's kit table) | about 13 for generic parts |
+| **Advanced** | Standard kit plus a Seeed Studio XIAO ESP32-S3 Sense (camera and microphone) | about 25 for generic parts, 18.90 list for the XIAO |
 | **Kit track gateway** (steps 22 to 25) | A Raspberry Pi Zero 2 W, a microSD card and a 5 V supply | 19.05 list for the Pi, plus the card and supply |
 | **Optional Arm board** | A Raspberry Pi Pico 2 W, to run the same rules on an Arm chip | 7.00 list |
 
-Local estimates convert rupee prices at PKR 276.25 per US dollar (State Bank of Pakistan, 14 December 2026). List prices are from the stores linked in the README, read on 17 December 2026, and change. Local electronics markets and AliExpress are usually far cheaper.
+Low-cost estimates are prices for generic parts in a low-cost electronics market, converted to US dollars on 14 December 2026. List prices are from the stores linked in the README, read on 17 December 2026, and change. Local electronics markets and AliExpress are usually far cheaper.
 
 **The board must have PSRAM.** Buy an ESP32-S3 marked **N16R8** or **N8R8**. A board without PSRAM runs out of memory once it holds a TLS connection and a buffer of readings.
 

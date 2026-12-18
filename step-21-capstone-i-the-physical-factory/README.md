@@ -47,7 +47,7 @@ Anyone can make one worked example run. A founder, an FDE or a factory engineer 
 
 ## What you will build
 
-A physical worker for a second industry in `capstone-i/`: by default **Ravi Masala Packers**, a fictional spice-packing line in Lahore with a belt, a load-cell weigher, a reject flap on a servo and a pack counter, all on one board (laptop board, QEMU, Wokwi or the bench). It runs a shift's reference day, keeps every pack inside the weight limits, rejects the rest, stops safely, and reports packs within weight per shift, priced per 1,000 good packs. You may choose another small operation instead (a cold-chain van, a greenhouse bay, a sorting table) if you write the same artefacts for it.
+A physical worker for a second industry in `capstone-i/`: by default **Northport Spice Packers**, a fictional spice-packing line in Rotterdam, the Netherlands with a belt, a load-cell weigher, a reject flap on a servo and a pack counter, all on one board (laptop board, QEMU, Wokwi or the bench). It runs a shift's reference day, keeps every pack inside the weight limits, rejects the rest, stops safely, and reports packs within weight per shift, priced per 1,000 good packs. You may choose another small operation instead (a cold-chain van, a greenhouse bay, a sorting table) if you write the same artefacts for it.
 
 ## The capstone requirements
 

@@ -92,7 +92,7 @@ Keeping the ESP32-S3 as the default is a chosen risk: today it wins on price, Wi
 - **2027 will be the year of physical AI, and this bootcamp gets you ready for it.** Physical AI is expected to move from lab demos to supervised commercial pilots in 2027: humanoid robots tested in factories, analysts telling buyers to keep fleet telemetry and task definitions free of any one robot vendor, and factory networks becoming production infrastructure ([Constellation Research](https://www.constellationr.com/insights/news/physical-ai-likely-move-front-2027), [Ericsson in EME Outlook](https://www.emeoutlookmag.com/industry-insights/opinion-2027-the-year-the-factory-network-becomes-production-infrastructure)). McKinsey partners add that each $1 spent on a robot used to come with about $5 on safety and integration, a ratio AI is starting to change, and that today's general-purpose robots run about 2 hours between downtimes against an 8- to 12-hour shift ([McKinsey](https://www.mckinsey.com/industries/industrials/our-insights/the-age-of-thinking-machines-perspectives-on-the-future-of-robotics)). Those pilots will be judged on return, safety and fleet orchestration, not on demos, and people stay in the loop before anything runs on its own. The work that wins is the layer between AI models and the machines on the floor: limits, stops, approvals, telemetry and swappable parts. That is the layer you build here. [Physical AI in 2027](docs/physical-ai-in-2027.md) has the sources, each cited as its source's claim.
 - **The hard part isn't the model.** A worker that moves a vent or a conveyor needs limits it can't talk its way past, a stop no agent can undo, commands that expire, approvals bound to what the person saw, and proof that every unsafe command is refused. Those are what you build.
 - **It's ready for the standard that is coming.** Every device you build has a driver, a reference file and three ways in, in the shape MHS describes, with everything MHS-specific in one adapter inside your MCP server.
-- **It's cheap.** The Virtual track costs nothing: the board, its sensors and the line run on your own laptop (Windows, Mac or Linux) or in your browser, and connect to your real Cloudflare Worker. The Kit track adds about US$13 of parts at local prices.
+- **It's cheap.** The Virtual track costs nothing: the board, its sensors and the line run on your own laptop (Windows, Mac or Linux) or in your browser, and connect to your real Cloudflare Worker. The Kit track adds about US$13 of generic parts.
 - **Rust on the board, because the AI writes the code.** Claude writes the firmware; you read it, test it and defend it. Rust's compiler refuses memory errors and data races before the code runs, and its types can make an unsafe command impossible to write. [Rust on the board](docs/rust-on-the-board.md) explains the choice and its risks.
 - **Complete directions, with prompts.** You do every step in Claude Code, and this is a hard bootcamp, so each step gives you complete directions: what good looks like, the architecture, the rails, then numbered instructions, each with a prompt to copy. The design call is still yours: you decide first, and Claude only challenges it. To stretch yourself, write your own prompt first and compare ([how](docs/writing-your-own-brief.md)).
 
@@ -209,7 +209,7 @@ The laptop board is the default because it needs nothing but the Rust toolchain;
 
 **The board must have PSRAM** (extra memory): order the **N16R8** or **N8R8** variant of the ESP32-S3, never one without PSRAM.
 
-| Kit part | Its job in the flour store | Local estimate, Pakistan (US$) | Buy from anywhere (list price, US$) |
+| Kit part | Its job in the flour store | Low-cost estimate (US$) | Buy from anywhere (list price, US$) |
 | --- | --- | --- | --- |
 | ESP32-S3 development board with PSRAM (N16R8 or N8R8) | The store's controller | 4.89 | [Espressif ESP32-S3-DevKitC-1](https://www.espressif.com/en/products/devkits/esp32-s3-devkitc-1) (links its stores); Adafruit's [ESP32-S3 with PSRAM](https://www.adafruit.com/product/5364) costs more |
 | Temperature and humidity sensor | Store climate | 0.80 | [DHT22](https://www.adafruit.com/product/385) (9.95) |
@@ -228,7 +228,7 @@ The laptop board is the default because it needs nothing but the Rust toolchain;
 | Storage box | Keeps the kit together | 0.72 | Any small box |
 | **Standard kit total** | | **12.61** | about 65 at Adafruit prices, before resistors and shipping |
 
-| Added for | Part | List price (US$) | Running total, local estimate where known |
+| Added for | Part | List price (US$) | Running total, low-cost estimate where known |
 | --- | --- | --- | --- |
 | Steps 1 to 21 | The Standard kit above | | about 13 |
 | Step 14 on the bench | One more micro servo, for the arm | 5.95 | about 14 to 19 |
@@ -236,9 +236,9 @@ The laptop board is the default because it needs nothing but the Rust toolchain;
 | Advanced tier (camera and microphone) | [Seeed Studio XIAO ESP32-S3 Sense](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html) | 18.90 | add about 19 |
 | Optional Arm board | [Raspberry Pi Pico 2 W](https://www.adafruit.com/product/6087) | 7.00 | add about 7 |
 
-Dollar figures convert local rupee estimates at PKR 276.25 per US dollar, the State Bank of Pakistan's rate for 14 December 2026; the Standard kit is about PKR 3,415. They are local-market estimates, not quotes, and list prices change. Local electronics markets and AliExpress are usually far cheaper than the list prices. [Kit and costs](docs/kit-and-costs.md) has the tiers, the cloud costs and how to keep them near zero.
+Low-cost estimates are prices for generic parts in a low-cost electronics market, converted to US dollars on 14 December 2026. They are estimates, not quotes, and list prices change. Local electronics markets and AliExpress are usually far cheaper than the list prices. [Kit and costs](docs/kit-and-costs.md) has the tiers, the cloud costs and how to keep them near zero.
 
-> ⚡ **Low voltage only.** No mains electricity and no hazardous machinery, ever. The servo runs on its own supply and shares ground with the board; 3.3 V inputs are protected, and a 5 V HC-SR04 from a local market needs a voltage divider on its echo pin. The stop button in this bootcamp is latched in firmware and saved to flash, so a reboot keeps it set, but **only a physical latching emergency stop that cuts actuator power is safe against a total power loss**. Real plants add safety relays, PLCs and a physical E-stop, and nothing here is certified for functional safety. [Safety rules](docs/safety-rules.md) has the whole list; read it before you wire anything.
+> ⚡ **Low voltage only.** No mains electricity and no hazardous machinery, ever. The servo runs on its own supply and shares ground with the board; 3.3 V inputs are protected, and a generic 5 V HC-SR04 needs a voltage divider on its echo pin. The stop button in this bootcamp is latched in firmware and saved to flash, so a reboot keeps it set, but **only a physical latching emergency stop that cuts actuator power is safe against a total power loss**. Real plants add safety relays, PLCs and a physical E-stop, and nothing here is certified for functional safety. [Safety rules](docs/safety-rules.md) has the whole list; read it before you wire anything.
 
 **Why two kinds of board?** The ESP32-S3 is a microcontroller. It runs one firmware image, on a real-time operating system across two cores, and it is good at a fixed job that must never miss a beat: the store's reflexes. The Raspberry Pi is a small Linux computer that you can log in to and change while it runs: right for the gateway. [Rust on the board](docs/rust-on-the-board.md#a-microcontroller-or-a-raspberry-pi) compares the two.
 

@@ -6,7 +6,7 @@ This bootcamp lets an AI Worker move things. These rules keep people, the bench 
 
 1. **Low voltage only.** USB power and AA batteries. No mains electricity, no relays switching mains, no heaters, no motors bigger than a micro servo, and no hazardous machinery, ever. Mains wiring fails the step.
 2. **The servo has its own supply.** Power it from the 4 x AA holder, not from the board, and connect the supply's ground to the board's ground (a common ground), or the control signal has nothing to measure against.
-3. **Protect 3.3 V inputs.** The ESP32-S3's pins take 3.3 V. A 5 V HC-SR04 from a local market sends 5 V on its echo pin: put a voltage divider on it (for example 1 kΩ and 2 kΩ). The HC-SR04 linked in the README is 3.3 V-safe.
+3. **Protect 3.3 V inputs.** The ESP32-S3's pins take 3.3 V. A generic 5 V HC-SR04 sends 5 V on its echo pin: put a voltage divider on it (for example 1 kΩ and 2 kΩ). The HC-SR04 linked in the README is 3.3 V-safe.
 4. **Unplug before you rewire.** Check the wiring against your `WIRING.md` before you power it.
 5. **Keep it tidy and supervised.** No loose wires near water or flour dust; don't leave a powered bench unattended.
 
