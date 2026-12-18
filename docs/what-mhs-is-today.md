@@ -27,6 +27,14 @@ Two short videos on Arm's YouTube channel show partners using the preview. They 
 - **AWS** describes MHS as a protocol layer between models and devices, simulated or real, and shows Claude Code using an MCP server for MHS to control several robots at once ([How Arm and AWS are coordinating multiple robots with AI agents through the Model Hardware Standard](https://www.youtube.com/watch?v=vjd5lhp2-9I), Arm, checked 18 December 2026).
 - **Universal Robots**, part of Teradyne Robotics, says it has built MHS into PolyScope X, its robot software, so that agents can find what a robot can do. It shows agents running four robots from Claude, and says a gap remains where safety compliance comes in ([How Arm and Universal Robots are integrating agentic AI into industrial robotics with MHS](https://www.youtube.com/watch?v=w740XMcwRaI), Arm, checked 18 December 2026).
 
+Arm's Drew Henry, executive vice president of Physical AI, described the split of control this way: "Operators decide what agents can ask each device to do", and each device enforces its own safety limits ([The Independent, 17 December 2026](https://www.independent.co.uk/tech/anthropic-ai-agent-machine-hardware-arm-b3104480.html)). In this bootcamp that is the owner's gate (check 1) and the device's own limits (check 3). Anthropic's Elizabeth Kelly said in the same report that MHS was created for science but reaches across industry, manufacturing and robotics.
+
+SiliconANGLE reports that the preview drew 46 times more requests to take part than expected, and that Anthropic and Arm are working with dozens of chipmakers, robotics firms and cloud providers, aiming to release MHS as an open-source standard in the coming months ([SiliconANGLE, 16 December 2026](https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/)).
+
+**What comes next.** The partners plan to add support for more devices and developer tools before open-sourcing MHS, with more details expected in the first half of 2027 ([aec+tech, 18 December 2026](https://www.aecplustech.com/blog/arm-model-hardware-standard-robotics)). The same piece notes that the specification's safety, permission, logging and liability details are not public yet, and that how MHS relates to OPC UA and ROS is worth watching; step 18 compares OPC UA for that reason.
+
+A Chinese report, translated by 36Kr, also names Doosan Robotics, QIAGEN and Tecan among partners and says Unitree's G1 humanoid connects through Hugging Face LeRobot's MHS support. It is a secondary report built on company figures, so treat these as unverified ([36Kr, 18 December 2026](https://eu.36kr.com/en/p/4117343054024961)).
+
 Both match the plug-in point this bootcamp uses: the agents reached the robots through MCP. The safety-compliance gap is why the device keeps the last word here (check 3), and why nothing in this bootcamp is called certified. The book covers the same videos in [42.4 The Model Hardware Standard](https://agentfactory.panaversity.org/physical-ai-workers/the-link-the-twin-and-mhs/the-model-hardware-standard/).
 
 ## What isn't published
@@ -64,6 +72,7 @@ Access is by application, for labs and advanced manufacturers first. A learner b
 
 ## Changelog
 
+- **18 December 2026 (later):** added SiliconANGLE's report of demand and the open-source aim, Arm's description of operator control from The Independent, and the first-half-2027 timeline (aec+tech) and a secondary partner report (36Kr).
 - **18 December 2026:** added [What partners have shown](#what-partners-have-shown) (the AWS and Universal Robots videos on Arm's channel); removed two details no published source supports (lab-pilot machine types, and an AWS signed-resume test). Still no specification published.
 - **17 December 2026:** first version, from Anthropic's research-preview post, its changelog entry, the Anthropic and Arm announcement, Arm's newsroom post and modelhardwarestandard.com. No specification published.
 
