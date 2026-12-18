@@ -1,0 +1,16 @@
+node_modules/
+target/
+.cloudflare/
+.wrangler/
+dist/
+.dev.vars
+.env
+*.pem
+*.key
+device-keys/
+.claude/settings.local.json
+.DS_Store
+wifi.env
+.embuild/
+release-keys/
+secure-boot-keys/
