@@ -1,10 +1,6 @@
 # Build Physical AI Workers Ready for the Model Hardware Standard: AI-Native Factories, Robots and Humanoids in 2027 and Beyond
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <img src="assets/hero-light.png" alt="Build Physical AI Workers Ready for the Model Hardware Standard, the AI-Native Founders Academy Part IV. MHS is one standard for AI agents to find devices and operate them safely, each with its own limits. We believe MHS will change AI applications in smart homes, smart offices and smart factories. On the right, your AI Worker on any model asks your remote MCP server, the one door: its tools and the owner's gate decide (check 1), and inside it, below the gate, the MHS adapter is where the standard plugs in. From there the worker reaches smart homes (door locks, thermostats, sensors), smart offices (meeting rooms, lights and air, access control) and smart factories (robot arms, packing lines, humanoids), each keeping its limits on the device; the site twin (check 2) and each device's own limits and stop (check 3) keep the last word. Built with the book's Part V and updated as soon as MHS is released." width="100%">
-</picture>
+<img src="assets/hero.png" alt="Build Physical AI Workers Ready for the Model Hardware Standard, the AI-Native Founders Academy Part IV: Rust, TypeScript and Claude Code; AI Agent Factory, PCPAI-F prep, no kit needed. On the right, an AI Worker requests an action and three checks follow: 1, the MCP server checks permissions, with the MHS adapter as a planned integration; 2, the site twin checks device state; 3, the device enforces its safety limits. The action then reaches smart homes, smart offices and smart factories." width="100%">
 
 *Part IV of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), for graduates of its [Part III](https://github.com/panaversity/learn-composable-ai-workers). Short name: **Physical AI Workers**. It prepares you for **PCPAI-F**, Panaversity Certified Physical AI: Foundations.*
 
