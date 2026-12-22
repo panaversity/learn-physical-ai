@@ -29,7 +29,7 @@ Guidance for AI coding agents (Claude Code, Codex and others) working in this re
 - **Aim: self-directed learners.** Keep `docs/take-charge-of-your-own-learning.md`, the README section that links it, and the **Reflection** item as the last item before the tag in every step's submission checklist. The four desired outcomes in `docs/desired-outcomes.md` are word for word the book's; change them everywhere together.
 - **Learning framework (PALF).** Read, Build, Defend, in `docs/ai-learning-framework.md`; keep its step numbers, defences and gates in step with the steps.
 - **Status.** Every step's instructions are complete ("Ready to build"). That does not mean a reference implementation was built and tested; never claim that. Steps 5 to 9 also say **"connection test owed"** until the board's Rust WebSocket client with certificate checking has been run in Wokwi and on a real ESP32-S3. There is no starter or solution code.
-- **The seven bootcamps are one path.** The README's "The Panaversity programs" section is the same in all seven repos apart from the "you are here" row and the last line. Change it in all seven together.
+- **Eight bootcamps: seven are one path, and the eighth (AI vs. AI, cyber security) stands alone.** The README's "The Panaversity programs" section is the same in these seven repos apart from the "you are here" row and the last line. Change it in all seven together. The eighth, `learn-ai-vs-ai-cybersecurity`, keeps its own shorter version, so update it too when a bootcamp's name, link or exam changes.
 
 ## Book chapters
 
