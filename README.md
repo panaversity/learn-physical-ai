@@ -31,6 +31,27 @@ This bootcamp gives it a body. Sunrise Bakery's flour store at its Gulberg outle
 
 It is the hands-on companion to [The AI Agent Factory, Second Edition](https://agentfactory.panaversity.org/). Its Part V, *Physical AI Workers* (Chapters 41 to 45), is this bootcamp's book: each step's **Learn first** links the Part V lessons to read before you build, then the earlier chapters the step stands on (MCP, securing connectors, MCP Apps, guardrails, evaluation, durable and ambient workers, and bricks) and the official docs. Part V goes live with the book's next release. **You learn by building.**
 
+## Career Guide 2027: where this bootcamp can take you
+
+<a href="https://agentfactory.panaversity.org/career-guide/"><img src="assets/career-guide-2027.jpg" alt="Cover of the Career Guide 2027, Powerful Combinations for the AI Era: AI plus your field plus experience. An experienced professional, a young person with a laptop, and a parent with a child stand on a road that leads to a city at sunrise" width="720"></a>
+
+> **Make AI your foundation.**<br>
+> **Make domain expertise your specialization.**<br>
+> **Make experience your advantage.**<br>
+> **Make solving real problems your career.**
+
+Panaversity's free guide is for seasoned professionals, those starting their careers, and parents. Here it is in one minute:
+
+1. **What is changing.** AI now does the routine part of many jobs, and beginners feel it first. A degree alone is no longer enough, and neither is experience alone.
+2. **What to do about it.** Combine AI with a field you know well, then add experience.
+3. **How far to go.** Level 1 is using and managing AI in your own field, with no coding. It is for everyone. Level 2 is building AI that other people use.
+4. **Where it leads.** You can be excellent in your own profession, work with clients as an engineer, or start a company.
+5. **How to begin.** In 90 days, finish one small piece of work that another person uses. You can start free.
+
+**Where this bootcamp fits.** This bootcamp is **Level 2**, for people whose field is machines: robotics, electrical, mechanical and similar work. You give a worker sensors and machines, safely. Come here after [Composable AI Workers](https://github.com/panaversity/learn-composable-ai-workers), or start here with [Step 00b](step-00b-a-starter-worker/) if you have an engineering background.
+
+**[Read the Career Guide](https://agentfactory.panaversity.org/career-guide/)** or **[download the PDF](https://agentfactory.panaversity.org/downloads/career-guide.pdf)** to share with family and friends.
+
 ## Ready for the Model Hardware Standard
 
 > [!IMPORTANT]
